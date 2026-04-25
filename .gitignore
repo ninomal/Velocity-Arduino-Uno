@@ -1,0 +1,12 @@
+# Diretório de build, binários e bibliotecas baixadas pelo gerenciador de pacotes
+.pio/
+
+# Configurações auto-geradas do VS Code (O PIO recria isso automaticamente)
+.vscode/
+
+# Outros arquivos temporários de C/C++
+*.o
+*.out
+*.elf
+*.hex
+*.bin
